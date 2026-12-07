@@ -1,6 +1,7 @@
 {
   "name": "레트로 브라운관 핑퐁",
   "short_name": "레트로 핑퐁",
+  "description": "1980년대 브라운관 감성의 모바일 레트로 핑퐁 아케이드 게임",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
