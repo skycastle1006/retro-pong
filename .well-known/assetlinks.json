@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.skycastle1006.twa",
+        "sha256_cert_fingerprints": ["98:8A:11:D6:BA:69:CC:8B:1B:91:18:67:E2:93:75:68:DD:26:36:76:CC:EE:CB:58:71:79:E1:CE:2B:8B:BD:F9"]
+      }
+    }]
